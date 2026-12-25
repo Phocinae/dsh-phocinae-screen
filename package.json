@@ -19,7 +19,6 @@
     "./lib/hook.mjs": "./lib/hook.mjs",
     "./lib/config.mjs": "./lib/config.mjs",
     "./lib/protocol.mjs": "./lib/protocol.mjs",
-    "./cordis.patch.yml": "./cordis.patch.yml",
     "./package.json": "./package.json"
   },
   "files": [
@@ -27,28 +26,20 @@
     "tools.mjs",
     "lib",
     "skills",
-    "cordis.patch.yml",
     "README.md",
     "CHANGELOG.md",
     "LICENSE"
   ],
-  "dsh": {
-    "manifestVersion": 1,
-    "bundle": {
-      "patch": "./cordis.patch.yml"
-    }
-  },
   "keywords": [
     "deepseek-harness",
     "dsh",
-    "dsh-plugin",
     "phocinae",
     "decision-model",
     "context-engineering",
     "context-compression",
     "relevance-screening",
     "local-inference",
-    "cordis-plugin"
+    "measurement-harness"
   ],
   "engines": {
     "node": "^22.19.0 || >=24.0.0",
